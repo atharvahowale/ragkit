@@ -87,6 +87,22 @@ anywhere Python runs, and a great teaching tool for how vector search works.
 - [ ] Markdown heading-aware chunking
 - [ ] Incremental index updates (no full rebuild)
 
+## Why this exists
+
+When we started wiring LLMs over internal operations runbooks, every example
+on the internet pulled a framework with a database attached. I only needed
+the honest core: chunk documents, embed them, search them. So I wrote that
+core, kept it dependency-light, and made every stage swappable — the hash
+embedder is there so the whole pipeline runs in tests with no API keys.
+
+## About
+
+Maintained by Rafael Fuentes — infrastructure and security engineer with 21+
+years in critical systems.
+
+- Blog: https://falifuentes.com
+- LinkedIn: https://linkedin.com/in/rafaelfuente
+
 ## License
 
 MIT
