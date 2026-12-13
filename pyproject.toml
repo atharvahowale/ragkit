@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ragkit"
+name = "falit-ragkit"
 version = "0.1.0"
 description = "A tiny, dependency-free retrieval-augmented generation toolkit in pure Python"
 readme = "README.md"
