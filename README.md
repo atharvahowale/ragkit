@@ -95,6 +95,19 @@ the honest core: chunk documents, embed them, search them. So I wrote that
 core, kept it dependency-light, and made every stage swappable — the hash
 embedder is there so the whole pipeline runs in tests with no API keys.
 
+## Installation
+
+```bash
+pip install ragkit
+```
+
+Then index a corpus and ask:
+
+```bash
+ragkit index ./docs
+ragkit ask "how do I rotate the signing keys"
+```
+
 ## About
 
 Maintained by Rafael Fuentes — infrastructure and security engineer with 21+
