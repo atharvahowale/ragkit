@@ -1,5 +1,10 @@
 # RAGKit
 
+[![CI](https://github.com/falitroke/ragkit/actions/workflows/ci.yml/badge.svg)](https://github.com/falitroke/ragkit/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/ragkit)](https://pypi.org/project/ragkit/)
+[![Downloads](https://img.shields.io/pypi/dm/ragkit)](https://pypi.org/project/ragkit/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **A tiny, dependency-free retrieval-augmented generation toolkit in pure Python.**
 
 RAGKit gives you the skeleton of a RAG pipeline — chunking, embedding,
