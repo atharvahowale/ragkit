@@ -2,6 +2,9 @@
 
 import json
 
+import pytest
+
+from ragkit import __version__
 from ragkit.cli import main
 
 
@@ -44,3 +47,11 @@ def test_add_directory(tmp_path):
     (pkg / "two.txt").write_text("second document about interpreters.", encoding="utf-8")
     (pkg / "skip.bin").write_bytes(b"\x00\x01")
     assert main(["add", str(pkg), "--index", str(tmp_path / "idx.json")]) == 0
+
+
+def test_version(capsys):
+    with pytest.raises(SystemExit) as exc:
+        main(["--version"])
+
+    assert exc.value.code == 0
+    assert capsys.readouterr().out.strip() == f"ragkit {__version__}"
