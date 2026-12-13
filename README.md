@@ -1,8 +1,8 @@
 # RAGKit
 
 [![CI](https://github.com/falitroke/ragkit/actions/workflows/ci.yml/badge.svg)](https://github.com/falitroke/ragkit/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/ragkit)](https://pypi.org/project/ragkit/)
-[![Downloads](https://img.shields.io/pypi/dm/ragkit)](https://pypi.org/project/ragkit/)
+[![PyPI](https://img.shields.io/pypi/v/falit-ragkit)](https://pypi.org/project/falit-ragkit/)
+[![Downloads](https://img.shields.io/pypi/dm/falit-ragkit)](https://pypi.org/project/falit-ragkit/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **A tiny, dependency-free retrieval-augmented generation toolkit in pure Python.**
@@ -33,7 +33,7 @@ $ ragkit query "how does backoff work?" --top 2
 ## Install
 
 ```bash
-pip install ragkit
+pip install falit-ragkit
 ```
 
 ## Usage
@@ -103,7 +103,7 @@ embedder is there so the whole pipeline runs in tests with no API keys.
 ## Installation
 
 ```bash
-pip install ragkit
+pip install falit-ragkit
 ```
 
 Then index a corpus and ask:
